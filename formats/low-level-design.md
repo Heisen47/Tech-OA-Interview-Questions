@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**235 questions**
+**236 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🔥 Nov 29, 2026|
 |**Amazon**|[Design an Extensible Return Resolution System](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|🔥 Nov 25, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Nov 24, 2026|
 |**Bloomberg LP / Adobe / Citadel / Amazon Web Services**|[Refactor a Cache for Pluggable Eviction Policies](https://www.fastprep.io/low-level-design/extensible-cache-eviction-policies)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-cache-eviction-policies)|🔥 Nov 24, 2026|
@@ -21,11 +22,11 @@
 |**Twitch / Citadel / Kotak Mahindra Bank / GitHub**|[Design and Implement a Terminal Battleship Game](https://www.fastprep.io/low-level-design/battleship-game)|[![Practice][p]](https://www.fastprep.io/low-level-design/battleship-game)|🔥 Nov 16, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Nov 15, 2026|
 |**Kotak Mahindra Bank**|[Design and Implement Meeting Room Search and Booking](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|[![Practice][p]](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|🔥 Nov 15, 2026|
-|**Amazon / Omnissa / Deloitte**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🔥 Nov 14, 2026|
-|**Dell Technologies / AQR Capital Management**|[Design and Implement a Hash Map](https://www.fastprep.io/low-level-design/test-driven-hash-map)|[![Practice][p]](https://www.fastprep.io/low-level-design/test-driven-hash-map)|🔥 Nov 14, 2026|
-|**Angel One**|[Design a Stock Portfolio Profit Tracker](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|🔥 Nov 14, 2026|
-|**The D.E. Shaw Group**|[Design an Online Bookstore with Its SQL Queries](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|[![Practice][p]](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|🔥 Nov 14, 2026|
-|**Addepar**|[Design and Implement Payment Authorization Holds](https://www.fastprep.io/low-level-design/payment-authorization-holds)|[![Practice][p]](https://www.fastprep.io/low-level-design/payment-authorization-holds)|🔥 Nov 14, 2026|
+|**Amazon / Omnissa / Deloitte**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🆕 Nov 14, 2026|
+|**Dell Technologies / AQR Capital Management**|[Design and Implement a Hash Map](https://www.fastprep.io/low-level-design/test-driven-hash-map)|[![Practice][p]](https://www.fastprep.io/low-level-design/test-driven-hash-map)|🆕 Nov 14, 2026|
+|**Angel One**|[Design a Stock Portfolio Profit Tracker](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|🆕 Nov 14, 2026|
+|**The D.E. Shaw Group**|[Design an Online Bookstore with Its SQL Queries](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|[![Practice][p]](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|🆕 Nov 14, 2026|
+|**Addepar**|[Design and Implement Payment Authorization Holds](https://www.fastprep.io/low-level-design/payment-authorization-holds)|[![Practice][p]](https://www.fastprep.io/low-level-design/payment-authorization-holds)|🆕 Nov 14, 2026|
 |**Amazon**|[Design and Implement Hotel Room Pricing](https://www.fastprep.io/low-level-design/hotel-room-pricing)|[![Practice][p]](https://www.fastprep.io/low-level-design/hotel-room-pricing)|🆕 Nov 13, 2026|
 |**Nykaa / Navi / Atlys / Rippling / Swiggy**|[Design a Shared Expense Splitting Service](https://www.fastprep.io/low-level-design/shared-expense-splitting-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shared-expense-splitting-domain)|🆕 Nov 12, 2026|
 |**Anduril / Siemens**|[Design and Implement a Doubly Linked List](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|[![Practice][p]](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|🆕 Nov 12, 2026|
