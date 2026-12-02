@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Robinhood**|[Service Dependency Load Factors](https://www.fastprep.io/problems/robinhood-service-dependency-load-factors)|Coding|[![Practice][p]](https://www.fastprep.io/problems/robinhood-service-dependency-load-factors)|Sep 16, 2026|
+|**Salesforce**|[Flatten Nested Map Paths with a Stack](https://www.fastprep.io/problems/salesforce-flatten-nested-map-paths)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-flatten-nested-map-paths)|Sep 16, 2026|
+|**Siemens**|[Padded Vector Batch Pipeline](https://www.fastprep.io/problems/siemens-padded-vector-batch-pipeline)|Coding|[![Practice][p]](https://www.fastprep.io/problems/siemens-padded-vector-batch-pipeline)|Sep 16, 2026|
+|**Squarepoint Capital**|[Mutable Record Store with Error Results](https://www.fastprep.io/problems/squarepoint-mutable-record-store)|Coding|[![Practice][p]](https://www.fastprep.io/problems/squarepoint-mutable-record-store)|Sep 16, 2026|
 |**Stripe**|[Monthly Latest-Balance Reconciliation](https://www.fastprep.io/problems/stripe-monthly-latest-balance-reconciliation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/stripe-monthly-latest-balance-reconciliation)|Sep 16, 2026|
 |**Tesla**|[Reduce-Based Map and Filter Pipeline](https://www.fastprep.io/problems/tesla-reduce-map-filter-pipeline)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tesla-reduce-map-filter-pipeline)|Sep 16, 2026|
 |**Walmart**|[Maximum Points by Deleting Elements](https://www.fastprep.io/problems/walmart-maximum-points-by-deleting-elements)|Coding|[![Practice][p]](https://www.fastprep.io/problems/walmart-maximum-points-by-deleting-elements)|Sep 16, 2026|
@@ -685,8 +689,6 @@
 |**Headway**|[Fixed-Window Rate Limiter Middleware](https://www.fastprep.io/project-coding/fixed-window-rate-limiter-middleware)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/fixed-window-rate-limiter-middleware)|Aug 06, 2026|
 |**Headway**|[Repair Insurance Eligibility Status Projection](https://www.fastprep.io/project-coding/repair-insurance-eligibility-status-projection)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-insurance-eligibility-status-projection)|Aug 06, 2026|
 |**TikTok**|[Distribution Center Package Allocation](https://www.fastprep.io/problems/tiktok-distribution-center-package-allocation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-distribution-center-package-allocation)|Aug 05, 2026|
-|**Netflix**|[Design Advertising Order Lifecycle Tracking](https://www.fastprep.io/system-design/advertising-order-lifecycle-tracking)|System design|[![Practice][p]](https://www.fastprep.io/system-design/advertising-order-lifecycle-tracking)|Aug 05, 2026|
-|**Netflix**|[Design an Advertising Frequency-Capping Service](https://www.fastprep.io/system-design/advertising-frequency-capping-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/advertising-frequency-capping-service)|Aug 05, 2026|
 |**TikTok**|[Concatenate Digit-wise Sums](https://www.fastprep.io/problems/tiktok-concatenate-digit-wise-sums)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-concatenate-digit-wise-sums)|Aug 05, 2026|
 |**TikTok**|[Count 2x2 Submatrices by Black Cells](https://www.fastprep.io/problems/tiktok-count-black-blocks)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-black-blocks)|Aug 05, 2026|
 |**TikTok**|[Count House Segments After Destruction](https://www.fastprep.io/problems/tiktok-count-house-segments-after-destruction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-house-segments-after-destruction)|Aug 05, 2026|
@@ -1537,7 +1539,6 @@
 |**Motive**|[Minimum Swaps to Group Circular Ones](https://www.fastprep.io/problems/motive-minimum-swaps-group-ones-circular)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-minimum-swaps-group-ones-circular)|Dec 18, 2025|
 |**Motive**|[Generate Palindromic Permutations](https://www.fastprep.io/problems/motive-palindromic-permutations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-palindromic-permutations)|Dec 18, 2025|
 |**Motive**|[Staircase Search In A Sorted Matrix](https://www.fastprep.io/problems/motive-search-row-column-sorted-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-search-row-column-sorted-matrix)|Dec 18, 2025|
-|**Motive / Meta**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|Dec 18, 2025|
 |**IMC Trading**|[Design an In-Memory Hotel Reservation System](https://www.fastprep.io/low-level-design/in-memory-hotel-reservation)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-hotel-reservation)|Dec 18, 2025|
 |**HackerRank**|[Ball Passing at Time K](https://www.fastprep.io/problems/hackerrank-ball-passing-at-time-k)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hackerrank-ball-passing-at-time-k)|Dec 17, 2025|
 |**HackerRank**|[Longest Equal Binary Subarray](https://www.fastprep.io/problems/hackerrank-longest-equal-binary-subarray)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hackerrank-longest-equal-binary-subarray)|Dec 17, 2025|
@@ -1747,5 +1748,4 @@
 |**Salesforce**|[Spam Text Classification](https://www.fastprep.io/problems/salesforce-spam-text-classification)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-spam-text-classification)|Aug 06, 2025|
 |**Salesforce**|[Viewable Profiles by User](https://www.fastprep.io/problems/salesforce-viewable-profiles-by-user)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-viewable-profiles-by-user)|Aug 06, 2025|
 |**Rippling**|[Distributed System Recovery](https://www.fastprep.io/problems/rippling-distributed-system-recovery)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-distributed-system-recovery)|Aug 03, 2025|
-|**Amazon**|[Largest Number With Digit Sum](https://www.fastprep.io/problems/amazon-largest-number-with-digit-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-largest-number-with-digit-sum)|Aug 03, 2025|
 <a id="bottom"></a>
