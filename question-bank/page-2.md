@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Robinhood**|[Friendship and Balance Tracker](https://www.fastprep.io/problems/robinhood-friendship-balance-tracker)|Coding|[![Practice][p]](https://www.fastprep.io/problems/robinhood-friendship-balance-tracker)|Sep 16, 2026|
 |**Robinhood**|[Service Dependency Load Factors](https://www.fastprep.io/problems/robinhood-service-dependency-load-factors)|Coding|[![Practice][p]](https://www.fastprep.io/problems/robinhood-service-dependency-load-factors)|Sep 16, 2026|
 |**Salesforce**|[Flatten Nested Map Paths with a Stack](https://www.fastprep.io/problems/salesforce-flatten-nested-map-paths)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-flatten-nested-map-paths)|Sep 16, 2026|
 |**Siemens**|[Padded Vector Batch Pipeline](https://www.fastprep.io/problems/siemens-padded-vector-batch-pipeline)|Coding|[![Practice][p]](https://www.fastprep.io/problems/siemens-padded-vector-batch-pipeline)|Sep 16, 2026|
@@ -1747,5 +1748,4 @@
 |**EvenUp**|[War Card Game Winner](https://www.fastprep.io/problems/evenup-war-card-game-winner)|Coding|[![Practice][p]](https://www.fastprep.io/problems/evenup-war-card-game-winner)|Aug 09, 2025|
 |**Salesforce**|[Spam Text Classification](https://www.fastprep.io/problems/salesforce-spam-text-classification)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-spam-text-classification)|Aug 06, 2025|
 |**Salesforce**|[Viewable Profiles by User](https://www.fastprep.io/problems/salesforce-viewable-profiles-by-user)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-viewable-profiles-by-user)|Aug 06, 2025|
-|**Rippling**|[Distributed System Recovery](https://www.fastprep.io/problems/rippling-distributed-system-recovery)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-distributed-system-recovery)|Aug 03, 2025|
 <a id="bottom"></a>
