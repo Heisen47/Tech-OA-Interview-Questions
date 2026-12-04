@@ -179,14 +179,14 @@
 |**Microsoft**|[Minimum Cost K-Capable Models](https://www.fastprep.io/problems/microsoft-minimum-cost-k-capable-models)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-minimum-cost-k-capable-models)|🆕 Oct 20, 2026|
 |**TikTok**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/tiktok-longest-substring-without-repeating-characters)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-longest-substring-without-repeating-characters)|🆕 Oct 20, 2026|
 |**TikTok**|[Next Greater Indices and Maximum Gap](https://www.fastprep.io/problems/tiktok-next-greater-elements-and-gap)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-next-greater-elements-and-gap)|🆕 Oct 20, 2026|
-|**Chubb**|[Minimize the Maximum Array Element](https://www.fastprep.io/problems/chubb-minimize-maximum-array-element)|[![Practice][p]](https://www.fastprep.io/problems/chubb-minimize-maximum-array-element)|🆕 Oct 19, 2026|
-|**Chubb**|[Maximize Revenue from Selling Items](https://www.fastprep.io/problems/chubb-maximize-revenue-from-selling-items)|[![Practice][p]](https://www.fastprep.io/problems/chubb-maximize-revenue-from-selling-items)|🆕 Oct 19, 2026|
-|**Chubb**|[Minimize the Sum of Prefix Costs](https://www.fastprep.io/problems/chubb-minimum-distinct-prefix-cost)|[![Practice][p]](https://www.fastprep.io/problems/chubb-minimum-distinct-prefix-cost)|🆕 Oct 19, 2026|
-|**Chubb**|[Count Valid Pairs](https://www.fastprep.io/problems/chubb-count-valid-divisible-interval-pairs)|[![Practice][p]](https://www.fastprep.io/problems/chubb-count-valid-divisible-interval-pairs)|🆕 Oct 19, 2026|
-|**Chubb**|[Maximum Element After Rotations](https://www.fastprep.io/problems/chubb-max-element-indexes-after-rotations)|[![Practice][p]](https://www.fastprep.io/problems/chubb-max-element-indexes-after-rotations)|🆕 Oct 19, 2026|
-|**Chubb**|[Reverse a Linked List](https://www.fastprep.io/problems/chubb-reverse-linked-list)|[![Practice][p]](https://www.fastprep.io/problems/chubb-reverse-linked-list)|🆕 Oct 19, 2026|
-|**Chubb**|[Unique Element Among Pairs](https://www.fastprep.io/problems/chubb-unique-element-among-pairs)|[![Practice][p]](https://www.fastprep.io/problems/chubb-unique-element-among-pairs)|🆕 Oct 19, 2026|
-|**Stripe**|[Split Tender Payments with Expiration and Refunds](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|🆕 Oct 19, 2026|
+|**Chubb**|[Minimize the Maximum Array Element](https://www.fastprep.io/problems/chubb-minimize-maximum-array-element)|[![Practice][p]](https://www.fastprep.io/problems/chubb-minimize-maximum-array-element)|Oct 19, 2026|
+|**Chubb**|[Maximize Revenue from Selling Items](https://www.fastprep.io/problems/chubb-maximize-revenue-from-selling-items)|[![Practice][p]](https://www.fastprep.io/problems/chubb-maximize-revenue-from-selling-items)|Oct 19, 2026|
+|**Chubb**|[Minimize the Sum of Prefix Costs](https://www.fastprep.io/problems/chubb-minimum-distinct-prefix-cost)|[![Practice][p]](https://www.fastprep.io/problems/chubb-minimum-distinct-prefix-cost)|Oct 19, 2026|
+|**Chubb**|[Count Valid Pairs](https://www.fastprep.io/problems/chubb-count-valid-divisible-interval-pairs)|[![Practice][p]](https://www.fastprep.io/problems/chubb-count-valid-divisible-interval-pairs)|Oct 19, 2026|
+|**Chubb**|[Maximum Element After Rotations](https://www.fastprep.io/problems/chubb-max-element-indexes-after-rotations)|[![Practice][p]](https://www.fastprep.io/problems/chubb-max-element-indexes-after-rotations)|Oct 19, 2026|
+|**Chubb**|[Reverse a Linked List](https://www.fastprep.io/problems/chubb-reverse-linked-list)|[![Practice][p]](https://www.fastprep.io/problems/chubb-reverse-linked-list)|Oct 19, 2026|
+|**Chubb**|[Unique Element Among Pairs](https://www.fastprep.io/problems/chubb-unique-element-among-pairs)|[![Practice][p]](https://www.fastprep.io/problems/chubb-unique-element-among-pairs)|Oct 19, 2026|
+|**Stripe**|[Split Tender Payments with Expiration and Refunds](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|Oct 19, 2026|
 |**Amazon**|[Binary Tree Spiral Level Order](https://www.fastprep.io/problems/amazon-binary-tree-spiral-level-order)|[![Practice][p]](https://www.fastprep.io/problems/amazon-binary-tree-spiral-level-order)|Oct 18, 2026|
 |**Amazon**|[Number of Islands](https://www.fastprep.io/problems/amazon-number-of-islands)|[![Practice][p]](https://www.fastprep.io/problems/amazon-number-of-islands)|Oct 18, 2026|
 |**Amazon**|[Minimum Cost of Left and Right Propagation](https://www.fastprep.io/problems/amazon-minimum-left-right-propagation-cost)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-left-right-propagation-cost)|Oct 18, 2026|
@@ -1839,4 +1839,5 @@
 |**Stripe**|[Fraud Ring Size](https://www.fastprep.io/problems/stripe-fraud-ring-size)|[![Practice][p]](https://www.fastprep.io/problems/stripe-fraud-ring-size)|Jul 10, 2026|
 |**Stripe**|[Risky Fraud Ring](https://www.fastprep.io/problems/stripe-risky-fraud-ring)|[![Practice][p]](https://www.fastprep.io/problems/stripe-risky-fraud-ring)|Jul 10, 2026|
 |**Two Sigma**|[Balanced Split String with Wildcards](https://www.fastprep.io/problems/two-sigma-balanced-split-string-with-wildcards)|[![Practice][p]](https://www.fastprep.io/problems/two-sigma-balanced-split-string-with-wildcards)|Jul 10, 2026|
+|**Two Sigma**|[Closest Color](https://www.fastprep.io/problems/two-sigma-closest-color)|[![Practice][p]](https://www.fastprep.io/problems/two-sigma-closest-color)|Jul 10, 2026|
 <a id="bottom"></a>
