@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[Trim a Binary Search Tree to a Range](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Sep 16, 2026|
 |**LinkedIn**|[Users with a Short Sign-In Session](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Sep 16, 2026|
 |**Meta**|[First Bad Version in a Monotone Array](https://www.fastprep.io/problems/meta-first-bad-version-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-first-bad-version-array)|Sep 16, 2026|
 |**Meta**|[Parenthesized String Calculator](https://www.fastprep.io/problems/meta-parenthesized-string-calculator)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-parenthesized-string-calculator)|Sep 16, 2026|
@@ -1747,5 +1748,4 @@
 |**Splunk / Atlassian**|[Cost-Aware Interactive Content Delivery](https://www.fastprep.io/system-design/cost-aware-interactive-content-delivery)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cost-aware-interactive-content-delivery)|Aug 13, 2025|
 |**Splunk**|[Prepaid Game-Card Payment Network](https://www.fastprep.io/system-design/prepaid-game-card-payment-network)|System design|[![Practice][p]](https://www.fastprep.io/system-design/prepaid-game-card-payment-network)|Aug 13, 2025|
 |**Splunk / Atlassian / Deliveroo**|[Resilient Sports Statistics Aggregation](https://www.fastprep.io/system-design/resilient-sports-statistics-aggregation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-sports-statistics-aggregation)|Aug 13, 2025|
-|**Splunk / Atlassian / Wayfair**|[Video Platform Capacity Planning](https://www.fastprep.io/system-design/video-platform-capacity-planning)|System design|[![Practice][p]](https://www.fastprep.io/system-design/video-platform-capacity-planning)|Aug 13, 2025|
 <a id="bottom"></a>

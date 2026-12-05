@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Splunk / Atlassian / Wayfair**|[Video Platform Capacity Planning](https://www.fastprep.io/system-design/video-platform-capacity-planning)|System design|[![Practice][p]](https://www.fastprep.io/system-design/video-platform-capacity-planning)|Aug 13, 2025|
 |**Marshall Wace**|[Maximum Events in a 60-Second Window](https://www.fastprep.io/problems/marshall-wace-sixty-second-event-window)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-sixty-second-event-window)|Aug 13, 2025|
 |**Marshall Wace**|[Successful Logins from Multiple Countries](https://www.fastprep.io/problems/marshall-wace-successful-logins-multiple-countries)|SQL|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-successful-logins-multiple-countries)|Aug 13, 2025|
 |**Citadel**|[Binary Min-Heap Operations](https://www.fastprep.io/problems/citadel-binary-min-heap-operations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/citadel-binary-min-heap-operations)|Aug 11, 2025|
@@ -1849,5 +1850,4 @@
 |**Postman**|[Large Responses](https://www.fastprep.io/problems/postman-large-responses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/postman-large-responses)|Sep 23, 2020|
 |**JP Morgan Chase**|[Complete an Egg Supply and Demand Forecasting Website](https://www.fastprep.io/project-coding/jpmorgan-egg-supply-demand-forecast)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/jpmorgan-egg-supply-demand-forecast)|Sep 19, 2020|
 |**Bloomberg LP**|[Palindrome Number](https://www.fastprep.io/problems/bloomberg-palindrome-number)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-palindrome-number)|Sep 18, 2020|
-|**Bloomberg LP**|[Traverse an Up-Down-Right Pointer Structure](https://www.fastprep.io/problems/bloomberg-up-down-right-pointer-traversal)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-up-down-right-pointer-traversal)|Sep 18, 2020|
 <a id="bottom"></a>
