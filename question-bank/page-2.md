@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Apple**|[Canonical N-Ary Tree Codec](https://www.fastprep.io/problems/apple-canonical-nary-tree-codec)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-canonical-nary-tree-codec)|Sep 16, 2026|
 |**Google**|[Trim a Binary Search Tree to a Range](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Sep 16, 2026|
 |**LinkedIn**|[Users with a Short Sign-In Session](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Sep 16, 2026|
 |**Meta**|[First Bad Version in a Monotone Array](https://www.fastprep.io/problems/meta-first-bad-version-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-first-bad-version-array)|Sep 16, 2026|
