@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Airbnb**|[Superhost Eligibility](https://www.fastprep.io/problems/airbnb-superhost-eligibility)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-superhost-eligibility)|Sep 16, 2026|
+|**Anthropic**|[Confirmed Profiling Events with First-Observed Starts](https://www.fastprep.io/problems/anthropic-confirmed-profiling-events-first-observed-starts)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-confirmed-profiling-events-first-observed-starts)|Sep 16, 2026|
+|**Anthropic**|[Convert Stack Samples to Trace Events](https://www.fastprep.io/problems/anthropic-convert-stack-samples-to-trace-events)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-convert-stack-samples-to-trace-events)|Sep 16, 2026|
 |**Apple**|[Canonical N-Ary Tree Codec](https://www.fastprep.io/problems/apple-canonical-nary-tree-codec)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-canonical-nary-tree-codec)|Sep 16, 2026|
 |**Google**|[Trim a Binary Search Tree to a Range](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-trim-binary-search-tree-range)|Sep 16, 2026|
 |**LinkedIn**|[Users with a Short Sign-In Session](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-users-with-short-session)|Sep 16, 2026|
@@ -1746,7 +1749,4 @@
 |**Apple**|[Extend a Three-Bot Rock Paper Scissors Game](https://www.fastprep.io/project-coding/apple-rock-paper-scissors-rounds)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/apple-rock-paper-scissors-rounds)|Aug 14, 2025|
 |**Motive**|[Search a Row-Major Sorted Matrix](https://www.fastprep.io/problems/motive-search-row-major-sorted-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-search-row-major-sorted-matrix)|Aug 13, 2025|
 |**Splunk**|[Activity Playlist Streaming Service](https://www.fastprep.io/system-design/activity-playlist-streaming-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/activity-playlist-streaming-service)|Aug 13, 2025|
-|**Splunk / Atlassian**|[Cost-Aware Interactive Content Delivery](https://www.fastprep.io/system-design/cost-aware-interactive-content-delivery)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cost-aware-interactive-content-delivery)|Aug 13, 2025|
-|**Splunk**|[Prepaid Game-Card Payment Network](https://www.fastprep.io/system-design/prepaid-game-card-payment-network)|System design|[![Practice][p]](https://www.fastprep.io/system-design/prepaid-game-card-payment-network)|Aug 13, 2025|
-|**Splunk / Atlassian / Deliveroo**|[Resilient Sports Statistics Aggregation](https://www.fastprep.io/system-design/resilient-sports-statistics-aggregation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-sports-statistics-aggregation)|Aug 13, 2025|
 <a id="bottom"></a>
