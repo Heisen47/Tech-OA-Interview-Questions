@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Pinterest**|[Time-Ordered Elevator Dispatch](https://www.fastprep.io/problems/pinterest-time-ordered-elevator-dispatch)|Coding|[![Practice][p]](https://www.fastprep.io/problems/pinterest-time-ordered-elevator-dispatch)|Sep 16, 2026|
+|**Agoda**|[Count Values Appearing Exactly Once](https://www.fastprep.io/problems/agoda-count-values-appearing-once)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-count-values-appearing-once)|Sep 16, 2026|
+|**Agoda**|[Longest All-Present Attendance Streak](https://www.fastprep.io/problems/agoda-longest-all-present-streak)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-longest-all-present-streak)|Sep 16, 2026|
+|**Airbnb**|[Median Home Price by City](https://www.fastprep.io/problems/airbnb-city-price-medians)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-city-price-medians)|Sep 16, 2026|
 |**Airbnb**|[Superhost Eligibility](https://www.fastprep.io/problems/airbnb-superhost-eligibility)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-superhost-eligibility)|Sep 16, 2026|
 |**Anthropic**|[Confirmed Profiling Events with First-Observed Starts](https://www.fastprep.io/problems/anthropic-confirmed-profiling-events-first-observed-starts)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-confirmed-profiling-events-first-observed-starts)|Sep 16, 2026|
 |**Anthropic**|[Convert Stack Samples to Trace Events](https://www.fastprep.io/problems/anthropic-convert-stack-samples-to-trace-events)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-convert-stack-samples-to-trace-events)|Sep 16, 2026|
@@ -295,7 +299,6 @@
 |**Syfe**|[Allocate And Release Brokerage Inventory](https://www.fastprep.io/low-level-design/brokerage-inventory-allocation)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/brokerage-inventory-allocation)|Sep 09, 2026|
 |**Get My Parking**|[List Failed And TTL-Expired Pending Payments](https://www.fastprep.io/low-level-design/failed-and-expired-pending-transactions)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/failed-and-expired-pending-transactions)|Sep 09, 2026|
 |**LinkedIn**|[Design a High-Throughput Single-Node Key-Value Store](https://www.fastprep.io/system-design/high-throughput-single-node-key-value-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/high-throughput-single-node-key-value-store)|Sep 09, 2026|
-|**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|Sep 09, 2026|
 |**Nuro**|[Design Petabyte-Scale Range Search for Large Rows](https://www.fastprep.io/system-design/large-row-range-query-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/large-row-range-query-search)|Sep 09, 2026|
 |**Verkada**|[Build Database-Backed GET and POST Endpoints](https://www.fastprep.io/project-coding/verkada-sqlite-backed-get-post-api)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/verkada-sqlite-backed-get-post-api)|Sep 09, 2026|
 |**Tekion**|[Open Lockers After Toggle Passes](https://www.fastprep.io/problems/tekion-100-lockers)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tekion-100-lockers)|Sep 09, 2026|
@@ -1254,6 +1257,7 @@
 |**Intuit**|[Small Business Network: Degrees of Separation](https://www.fastprep.io/problems/intuit-small-business-network-degrees-of-separation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-small-business-network-degrees-of-separation)|May 08, 2026|
 |**Google**|[All Root-to-Leaf Paths in a Binary Tree](https://www.fastprep.io/problems/google-binary-tree-root-to-leaf-paths)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-binary-tree-root-to-leaf-paths)|May 07, 2026|
 |**Google**|[Three Sum: Unique Target Triplets](https://www.fastprep.io/problems/google-three-sum-target-unique-triplets)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-three-sum-target-unique-triplets)|May 07, 2026|
+|**Citadel**|[Tail: The Last n Lines of a Very Large File](https://www.fastprep.io/project-coding/citadel-tail-last-lines)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/citadel-tail-last-lines)|May 07, 2026|
 |**Stripe**|[Conditional Group Aggregation](https://www.fastprep.io/problems/stripe-conditional-group-aggregation)|SQL|[![Practice][p]](https://www.fastprep.io/problems/stripe-conditional-group-aggregation)|May 06, 2026|
 |**Stripe**|[Build an Image Prediction Pipeline](https://www.fastprep.io/project-coding/stripe-image-prediction-pipeline)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/stripe-image-prediction-pipeline)|May 06, 2026|
 |**OpenAI**|[ChatApp with Bots](https://www.fastprep.io/problems/openai-chatapp-with-bots)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-chatapp-with-bots)|May 05, 2026|
@@ -1745,8 +1749,4 @@
 |**Apple**|[Coin Change](https://www.fastprep.io/problems/apple-coin-change)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-coin-change)|Aug 14, 2025|
 |**Apple**|[Collect Letters Along a Unique Grid Path](https://www.fastprep.io/problems/apple-collect-letters-along-grid-path)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-collect-letters-along-grid-path)|Aug 14, 2025|
 |**Apple**|[Maximum Weight in Two Bags](https://www.fastprep.io/problems/apple-two-bag-knapsack)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-two-bag-knapsack)|Aug 14, 2025|
-|**Apple**|[Coin Change II](https://www.fastprep.io/problems/apple-coin-change-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-coin-change-ii)|Aug 14, 2025|
-|**Apple**|[Extend a Three-Bot Rock Paper Scissors Game](https://www.fastprep.io/project-coding/apple-rock-paper-scissors-rounds)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/apple-rock-paper-scissors-rounds)|Aug 14, 2025|
-|**Motive**|[Search a Row-Major Sorted Matrix](https://www.fastprep.io/problems/motive-search-row-major-sorted-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-search-row-major-sorted-matrix)|Aug 13, 2025|
-|**Splunk**|[Activity Playlist Streaming Service](https://www.fastprep.io/system-design/activity-playlist-streaming-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/activity-playlist-streaming-service)|Aug 13, 2025|
 <a id="bottom"></a>
