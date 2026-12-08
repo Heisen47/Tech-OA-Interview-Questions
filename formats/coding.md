@@ -139,8 +139,8 @@
 |**Yellow.ai**|[Count Groups of Diseased Plants](https://www.fastprep.io/problems/yellow-ai-diseased-plant-groups)|[![Practice][p]](https://www.fastprep.io/problems/yellow-ai-diseased-plant-groups)|🆕 Oct 24, 2026|
 |**Yellow.ai**|[Maximum Later Checkpoint Altitude Gain](https://www.fastprep.io/problems/yellow-ai-maximum-altitude-gain)|[![Practice][p]](https://www.fastprep.io/problems/yellow-ai-maximum-altitude-gain)|🆕 Oct 24, 2026|
 |**Stripe**|[Business Account KYC Verification — Parts 1–5](https://www.fastprep.io/problems/stripe-kyc-business-verification)|[![Practice][p]](https://www.fastprep.io/problems/stripe-kyc-business-verification)|🆕 Oct 24, 2026|
-|**TikTok**|[Check Array Arithmetic Expressions](https://www.fastprep.io/problems/tiktok-check-array-arithmetic-expressions)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-check-array-arithmetic-expressions)|🆕 Oct 23, 2026|
-|**TikTok**|[Wait Until the Next Shuttle](https://www.fastprep.io/problems/tiktok-next-shuttle-wait-time)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-next-shuttle-wait-time)|🆕 Oct 23, 2026|
+|**TikTok**|[Check Array Arithmetic Expressions](https://www.fastprep.io/problems/tiktok-check-array-arithmetic-expressions)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-check-array-arithmetic-expressions)|Oct 23, 2026|
+|**TikTok**|[Wait Until the Next Shuttle](https://www.fastprep.io/problems/tiktok-next-shuttle-wait-time)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-next-shuttle-wait-time)|Oct 23, 2026|
 |**Scale AI**|[Lowest Common Ancestor in a General Tree](https://www.fastprep.io/problems/scale-ai-lowest-common-ancestor-general-tree)|[![Practice][p]](https://www.fastprep.io/problems/scale-ai-lowest-common-ancestor-general-tree)|Oct 22, 2026|
 |**NVIDIA**|[Count Ideal Numbers in a Range](https://www.fastprep.io/problems/nvidia-count-ideal-numbers)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-count-ideal-numbers)|Oct 22, 2026|
 |**NVIDIA**|[Generate Bit Mask](https://www.fastprep.io/problems/nvidia-generate-bit-mask)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-generate-bit-mask)|Oct 22, 2026|
