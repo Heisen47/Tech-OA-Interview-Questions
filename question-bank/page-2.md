@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[First and Last Target Position in a Mountain Array](https://www.fastprep.io/problems/google-mountain-array-target-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-mountain-array-target-range)|Sep 17, 2026|
 |**Amazon**|[Latest Stock State Across Distribution Centers](https://www.fastprep.io/system-design/distribution-center-stock-state)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distribution-center-stock-state)|Sep 17, 2026|
 |**Amazon**|[Hierarchical Document Search](https://www.fastprep.io/problems/amazon-hierarchical-document-search)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-hierarchical-document-search)|Sep 17, 2026|
 |**Amazon**|[Lazy Merge of Sorted Event Streams](https://www.fastprep.io/problems/amazon-lazy-event-stream-merge)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-lazy-event-stream-merge)|Sep 17, 2026|
@@ -711,7 +712,6 @@
 |**Adobe**|[Trapped Characters in a Grid](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Aug 09, 2026|
 |**NVIDIA**|[Linked List Palindrome in Constant Space](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Coding|[![Practice][p]](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Aug 08, 2026|
 |**Zoox**|[Design a Real-Time Fleet Location Display](https://www.fastprep.io/system-design/real-time-fleet-location-display)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-fleet-location-display)|Aug 07, 2026|
-|**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|Aug 07, 2026|
 |**Bloomberg LP**|[Merge Intervals](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Aug 07, 2026|
 |**Bloomberg LP**|[Valid Palindrome II](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Aug 07, 2026|
 |**OpenAI**|[Design an AI Model Playground with Shareable Sessions](https://www.fastprep.io/system-design/shareable-ai-model-playground)|System design|[![Practice][p]](https://www.fastprep.io/system-design/shareable-ai-model-playground)|Aug 07, 2026|
@@ -1453,6 +1453,7 @@
 |**Google**|[Frequency-Weighted Next-Word Sampling](https://www.fastprep.io/problems/google-frequency-weighted-next-word-sampling)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-frequency-weighted-next-word-sampling)|Feb 28, 2026|
 |**Google**|[Select First or Last K Stream Words](https://www.fastprep.io/problems/google-select-first-or-last-k-stream-words)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-select-first-or-last-k-stream-words)|Feb 28, 2026|
 |**Google**|[Weighted Next-Word Prediction From Training Sequences](https://www.fastprep.io/problems/google-weighted-next-word-prediction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-weighted-next-word-prediction)|Feb 28, 2026|
+|**Salesforce**|[Design an Agent Workflow for Bank Documents](https://www.fastprep.io/system-design/bank-document-agent-workflow)|System design|[![Practice][p]](https://www.fastprep.io/system-design/bank-document-agent-workflow)|Feb 28, 2026|
 |**Microsoft**|[Recover Corrupted Master Page](https://www.fastprep.io/problems/microsoft-recover-corrupted-master-page)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-recover-corrupted-master-page)|Feb 27, 2026|
 |**Uber**|[Kth Greater Element Indexes](https://www.fastprep.io/problems/uber-kth-greater-element-indexes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-kth-greater-element-indexes)|Feb 24, 2026|
 |**Uber**|[Kth Largest Subarray Bitwise OR](https://www.fastprep.io/problems/uber-kth-largest-subarray-bitwise-or)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-kth-largest-subarray-bitwise-or)|Feb 24, 2026|
@@ -1743,5 +1744,4 @@
 |**Marshall Wace**|[Minimum Full Glasses for an Exact Water Volume](https://www.fastprep.io/problems/marshall-wace-minimum-full-glasses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-minimum-full-glasses)|Sep 22, 2025|
 |**Marshall Wace**|[Smallest Absolute Difference Between Two Array Elements](https://www.fastprep.io/problems/marshall-wace-smallest-absolute-difference)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-smallest-absolute-difference)|Sep 22, 2025|
 |**Marshall Wace**|[Maximum Sum with at Most Three Two-Element Tiles](https://www.fastprep.io/problems/marshall-wace-three-two-element-tiles)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-three-two-element-tiles)|Sep 22, 2025|
-|**PeopleStrong**|[Ceiling Value in a Sorted Array](https://www.fastprep.io/problems/peoplestrong-ceiling-in-sorted-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/peoplestrong-ceiling-in-sorted-array)|Sep 20, 2025|
 <a id="bottom"></a>
