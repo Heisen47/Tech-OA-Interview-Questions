@@ -21,27 +21,27 @@
 |**Microsoft**|[Totals from a Tiered Rate Table](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|🆕 Oct 30, 2026|
 |**Microsoft**|[Coin Change](https://www.fastprep.io/problems/microsoft-coin-change)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-coin-change)|🆕 Oct 30, 2026|
 |**Roblox**|[Candy Crush Grid Matching and Gravity](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|[![Practice][p]](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|🆕 Oct 30, 2026|
-|**Microsoft**|[Fewest Buses with the Full Route](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|🆕 Oct 29, 2026|
-|**Microsoft**|[Pizza Price Calculator](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|🆕 Oct 29, 2026|
-|**Oracle**|[Maximum Bouquet Value](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|[![Practice][p]](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|🆕 Oct 29, 2026|
-|**Oracle**|[Trapping Rain Water](https://www.fastprep.io/problems/oracle-trapping-rain-water)|[![Practice][p]](https://www.fastprep.io/problems/oracle-trapping-rain-water)|🆕 Oct 29, 2026|
-|**Oracle**|[Design Authentication Manager](https://www.fastprep.io/problems/oracle-authentication-manager)|[![Practice][p]](https://www.fastprep.io/problems/oracle-authentication-manager)|🆕 Oct 29, 2026|
-|**ByteDance**|[Shortest-Job-First Process Scheduling](https://www.fastprep.io/problems/bytedance-shortest-job-first-scheduling)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-shortest-job-first-scheduling)|🆕 Oct 29, 2026|
-|**ByteDance**|[Meeting Rooms](https://www.fastprep.io/problems/bytedance-meeting-rooms)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-meeting-rooms)|🆕 Oct 29, 2026|
-|**ByteDance**|[Meeting Rooms II](https://www.fastprep.io/problems/bytedance-meeting-rooms-ii)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-meeting-rooms-ii)|🆕 Oct 29, 2026|
-|**Microsoft**|[Corporation Reporting Lines](https://www.fastprep.io/problems/microsoft-corporation-reporting-lines)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-corporation-reporting-lines)|🆕 Oct 29, 2026|
-|**Microsoft**|[Random Forest Classifier from Scratch](https://www.fastprep.io/problems/microsoft-random-forest-classifier)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-random-forest-classifier)|🆕 Oct 29, 2026|
-|**Databricks**|[Path Between Two Nodes of a Fibonacci Tree](https://www.fastprep.io/problems/databricks-fibonacci-tree-path)|[![Practice][p]](https://www.fastprep.io/problems/databricks-fibonacci-tree-path)|🆕 Oct 29, 2026|
-|**Crowdstrike**|[Single-Condition Product Filter](https://www.fastprep.io/problems/crowdstrike-single-condition-product-filter)|[![Practice][p]](https://www.fastprep.io/problems/crowdstrike-single-condition-product-filter)|🆕 Oct 29, 2026|
-|**LinkedIn**|[Sum an Arbitrary-Dimensional Array](https://www.fastprep.io/problems/linkedin-multidimensional-array-sum)|[![Practice][p]](https://www.fastprep.io/problems/linkedin-multidimensional-array-sum)|🆕 Oct 29, 2026|
-|**Tower Research Capital**|[Maximum Signal Walk in a Server Tree](https://www.fastprep.io/problems/tower-research-capital-maximum-signal-walk-server-tree)|[![Practice][p]](https://www.fastprep.io/problems/tower-research-capital-maximum-signal-walk-server-tree)|🆕 Oct 29, 2026|
-|**Procol**|[Max Frequency Tracker](https://www.fastprep.io/problems/procol-max-frequency-tracker)|[![Practice][p]](https://www.fastprep.io/problems/procol-max-frequency-tracker)|🆕 Oct 29, 2026|
-|**Procol**|[Remove K Digits](https://www.fastprep.io/problems/procol-remove-k-digits)|[![Practice][p]](https://www.fastprep.io/problems/procol-remove-k-digits)|🆕 Oct 29, 2026|
-|**Rippling**|[In-Memory Priority Task Scheduler](https://www.fastprep.io/problems/rippling-priority-task-scheduler)|[![Practice][p]](https://www.fastprep.io/problems/rippling-priority-task-scheduler)|🆕 Oct 29, 2026|
-|**OpenAI**|[Determine the Winner of Three-Card Hands](https://www.fastprep.io/problems/openai-three-card-hand-winner)|[![Practice][p]](https://www.fastprep.io/problems/openai-three-card-hand-winner)|🆕 Oct 29, 2026|
-|**Rippling**|[Corporate Card Expense Rules](https://www.fastprep.io/problems/rippling-corporate-card-rules-engine)|[![Practice][p]](https://www.fastprep.io/problems/rippling-corporate-card-rules-engine)|🆕 Oct 29, 2026|
-|**Databricks**|[Minimize Commute](https://www.fastprep.io/problems/databricks-minimize-commute)|[![Practice][p]](https://www.fastprep.io/problems/databricks-minimize-commute)|🆕 Oct 29, 2026|
-|**Google**|[Count Good Numbers](https://www.fastprep.io/problems/google-count-good-numbers)|[![Practice][p]](https://www.fastprep.io/problems/google-count-good-numbers)|🆕 Oct 29, 2026|
+|**Microsoft**|[Fewest Buses with the Full Route](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|Oct 29, 2026|
+|**Microsoft**|[Pizza Price Calculator](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|Oct 29, 2026|
+|**Oracle**|[Maximum Bouquet Value](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|[![Practice][p]](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|Oct 29, 2026|
+|**Oracle**|[Trapping Rain Water](https://www.fastprep.io/problems/oracle-trapping-rain-water)|[![Practice][p]](https://www.fastprep.io/problems/oracle-trapping-rain-water)|Oct 29, 2026|
+|**Oracle**|[Design Authentication Manager](https://www.fastprep.io/problems/oracle-authentication-manager)|[![Practice][p]](https://www.fastprep.io/problems/oracle-authentication-manager)|Oct 29, 2026|
+|**ByteDance**|[Shortest-Job-First Process Scheduling](https://www.fastprep.io/problems/bytedance-shortest-job-first-scheduling)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-shortest-job-first-scheduling)|Oct 29, 2026|
+|**ByteDance**|[Meeting Rooms](https://www.fastprep.io/problems/bytedance-meeting-rooms)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-meeting-rooms)|Oct 29, 2026|
+|**ByteDance**|[Meeting Rooms II](https://www.fastprep.io/problems/bytedance-meeting-rooms-ii)|[![Practice][p]](https://www.fastprep.io/problems/bytedance-meeting-rooms-ii)|Oct 29, 2026|
+|**Microsoft**|[Corporation Reporting Lines](https://www.fastprep.io/problems/microsoft-corporation-reporting-lines)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-corporation-reporting-lines)|Oct 29, 2026|
+|**Microsoft**|[Random Forest Classifier from Scratch](https://www.fastprep.io/problems/microsoft-random-forest-classifier)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-random-forest-classifier)|Oct 29, 2026|
+|**Databricks**|[Path Between Two Nodes of a Fibonacci Tree](https://www.fastprep.io/problems/databricks-fibonacci-tree-path)|[![Practice][p]](https://www.fastprep.io/problems/databricks-fibonacci-tree-path)|Oct 29, 2026|
+|**Crowdstrike**|[Single-Condition Product Filter](https://www.fastprep.io/problems/crowdstrike-single-condition-product-filter)|[![Practice][p]](https://www.fastprep.io/problems/crowdstrike-single-condition-product-filter)|Oct 29, 2026|
+|**LinkedIn**|[Sum an Arbitrary-Dimensional Array](https://www.fastprep.io/problems/linkedin-multidimensional-array-sum)|[![Practice][p]](https://www.fastprep.io/problems/linkedin-multidimensional-array-sum)|Oct 29, 2026|
+|**Tower Research Capital**|[Maximum Signal Walk in a Server Tree](https://www.fastprep.io/problems/tower-research-capital-maximum-signal-walk-server-tree)|[![Practice][p]](https://www.fastprep.io/problems/tower-research-capital-maximum-signal-walk-server-tree)|Oct 29, 2026|
+|**Procol**|[Max Frequency Tracker](https://www.fastprep.io/problems/procol-max-frequency-tracker)|[![Practice][p]](https://www.fastprep.io/problems/procol-max-frequency-tracker)|Oct 29, 2026|
+|**Procol**|[Remove K Digits](https://www.fastprep.io/problems/procol-remove-k-digits)|[![Practice][p]](https://www.fastprep.io/problems/procol-remove-k-digits)|Oct 29, 2026|
+|**Rippling**|[In-Memory Priority Task Scheduler](https://www.fastprep.io/problems/rippling-priority-task-scheduler)|[![Practice][p]](https://www.fastprep.io/problems/rippling-priority-task-scheduler)|Oct 29, 2026|
+|**OpenAI**|[Determine the Winner of Three-Card Hands](https://www.fastprep.io/problems/openai-three-card-hand-winner)|[![Practice][p]](https://www.fastprep.io/problems/openai-three-card-hand-winner)|Oct 29, 2026|
+|**Rippling**|[Corporate Card Expense Rules](https://www.fastprep.io/problems/rippling-corporate-card-rules-engine)|[![Practice][p]](https://www.fastprep.io/problems/rippling-corporate-card-rules-engine)|Oct 29, 2026|
+|**Databricks**|[Minimize Commute](https://www.fastprep.io/problems/databricks-minimize-commute)|[![Practice][p]](https://www.fastprep.io/problems/databricks-minimize-commute)|Oct 29, 2026|
+|**Google**|[Count Good Numbers](https://www.fastprep.io/problems/google-count-good-numbers)|[![Practice][p]](https://www.fastprep.io/problems/google-count-good-numbers)|Oct 29, 2026|
 |**Amazon**|[Are Two People Relatives in a Family Tree?](https://www.fastprep.io/problems/amazon-family-tree-relatives)|[![Practice][p]](https://www.fastprep.io/problems/amazon-family-tree-relatives)|Oct 28, 2026|
 |**Apple**|[Design a Food Rating System](https://www.fastprep.io/problems/apple-food-rating-system)|[![Practice][p]](https://www.fastprep.io/problems/apple-food-rating-system)|Oct 28, 2026|
 |**eBay**|[Count Staircases with Strictly Increasing Steps](https://www.fastprep.io/problems/ebay-count-distinct-height-staircases)|[![Practice][p]](https://www.fastprep.io/problems/ebay-count-distinct-height-staircases)|Oct 28, 2026|
@@ -1843,4 +1843,5 @@
 |**TCS**|[Array Rank Transform](https://www.fastprep.io/problems/tcs-array-rank-transform)|[![Practice][p]](https://www.fastprep.io/problems/tcs-array-rank-transform)|Jul 10, 2026|
 |**Codeium**|[Biggest Connected Component](https://www.fastprep.io/problems/codeium-biggest-connected-component)|[![Practice][p]](https://www.fastprep.io/problems/codeium-biggest-connected-component)|Jul 10, 2026|
 |**Flexport**|[Choose the Next Hidden-Word Guess](https://www.fastprep.io/problems/flexport-next-word-guess)|[![Practice][p]](https://www.fastprep.io/problems/flexport-next-word-guess)|Jul 10, 2026|
+|**Apple**|[Phone Directory](https://www.fastprep.io/problems/apple-phone-directory)|[![Practice][p]](https://www.fastprep.io/problems/apple-phone-directory)|Jul 10, 2026|
 <a id="bottom"></a>
