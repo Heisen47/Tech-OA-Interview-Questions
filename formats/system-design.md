@@ -2,13 +2,14 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**807 questions**
+**809 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
+|**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 11, 2026|
 |**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🔥 Dec 11, 2026|
 |**Salesforce / American Express / Booking.com / Capital One / Atlassian**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|🔥 Dec 11, 2026|
@@ -29,6 +30,8 @@
 |**Yahoo**|[Design an LLM-Based Web Search Product](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|[![Practice][p]](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|🔥 Dec 09, 2026|
 |**Google / Snap Inc. / Roblox**|[Design a Harmful-Content Classification Service](https://www.fastprep.io/system-design/harmful-content-classification-service)|[![Practice][p]](https://www.fastprep.io/system-design/harmful-content-classification-service)|🔥 Dec 08, 2026|
 |**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 08, 2026|
+|**Google**|[Design a Multimodal Transit Journey Planner](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|[![Practice][p]](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|🔥 Dec 08, 2026|
+|**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🔥 Dec 08, 2026|
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox / Salesforce**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
@@ -248,7 +251,6 @@
 |**LinkedIn**|[Design a Personalized Recruiter Outreach Platform](https://www.fastprep.io/system-design/personalized-recruiter-outreach-platform)|[![Practice][p]](https://www.fastprep.io/system-design/personalized-recruiter-outreach-platform)|Oct 15, 2026|
 |**Google / ByteDance / Stripe**|[Design Fraud-Risk Scoring for Protected Actions](https://www.fastprep.io/system-design/fraud-risk-scoring-for-protected-actions)|[![Practice][p]](https://www.fastprep.io/system-design/fraud-risk-scoring-for-protected-actions)|Oct 15, 2026|
 |**Scale AI**|[Design an Embedding and Classification API](https://www.fastprep.io/system-design/embedding-and-classification-api)|[![Practice][p]](https://www.fastprep.io/system-design/embedding-and-classification-api)|Oct 15, 2026|
-|**Bloomberg LP / Atlassian**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|Oct 15, 2026|
 |**Coinbase / Goldman Sachs / Robinhood / Bloomberg LP**|[Design a Brokerage Order Processing System](https://www.fastprep.io/system-design/brokerage-order-processing-system)|[![Practice][p]](https://www.fastprep.io/system-design/brokerage-order-processing-system)|Oct 14, 2026|
 |**Robinhood / Rippling**|[Large-Input Word Frequency Analysis](https://www.fastprep.io/system-design/large-input-word-frequency-analysis)|[![Practice][p]](https://www.fastprep.io/system-design/large-input-word-frequency-analysis)|Oct 14, 2026|
 |**Attentive / Oracle / Amperity / Snap Inc. / Waabi / LinkedIn**|[Design a Time Series Metrics Database](https://www.fastprep.io/system-design/time-series-metrics-database)|[![Practice][p]](https://www.fastprep.io/system-design/time-series-metrics-database)|Oct 14, 2026|
