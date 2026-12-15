@@ -8,19 +8,19 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
-|**Applied Intuition**|[Locate Vehicles with Square Queries](https://www.fastprep.io/problems/applied-intuition-locate-vehicles-with-square-queries)|[![Practice][p]](https://www.fastprep.io/problems/applied-intuition-locate-vehicles-with-square-queries)|🆕 Oct 30, 2026|
-|**Compass International Holdings**|[Decode String](https://www.fastprep.io/problems/compass-decode-string)|[![Practice][p]](https://www.fastprep.io/problems/compass-decode-string)|🆕 Oct 30, 2026|
-|**Microsoft**|[Number Words to Digits in Any Language](https://www.fastprep.io/problems/microsoft-number-words-to-digits)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-number-words-to-digits)|🆕 Oct 30, 2026|
-|**Nutanix**|[Design Hit Counter](https://www.fastprep.io/problems/nutanix-design-hit-counter)|[![Practice][p]](https://www.fastprep.io/problems/nutanix-design-hit-counter)|🆕 Oct 30, 2026|
-|**OpenAI**|[Elevator Scheduling Simulation](https://www.fastprep.io/problems/openai-elevator-scheduling)|[![Practice][p]](https://www.fastprep.io/problems/openai-elevator-scheduling)|🆕 Oct 30, 2026|
-|**Snap Inc.**|[Peak of an Increasing-Then-Decreasing Array](https://www.fastprep.io/problems/snap-inc-peak-of-increasing-decreasing-array)|[![Practice][p]](https://www.fastprep.io/problems/snap-inc-peak-of-increasing-decreasing-array)|🆕 Oct 30, 2026|
-|**Spotify**|[Closest Vehicle and Charger in a Line](https://www.fastprep.io/problems/spotify-closest-vehicle-and-charger-in-a-line)|[![Practice][p]](https://www.fastprep.io/problems/spotify-closest-vehicle-and-charger-in-a-line)|🆕 Oct 30, 2026|
-|**Spotify**|[Global Charger Assignment](https://www.fastprep.io/problems/spotify-global-charger-assignment)|[![Practice][p]](https://www.fastprep.io/problems/spotify-global-charger-assignment)|🆕 Oct 30, 2026|
-|**Spotify**|[Nearest Charging Station on a Grid](https://www.fastprep.io/problems/spotify-nearest-charging-station-on-a-grid)|[![Practice][p]](https://www.fastprep.io/problems/spotify-nearest-charging-station-on-a-grid)|🆕 Oct 30, 2026|
-|**Spotify**|[Shortest Path in a Blocked Grid](https://www.fastprep.io/problems/spotify-shortest-path-in-a-blocked-grid)|[![Practice][p]](https://www.fastprep.io/problems/spotify-shortest-path-in-a-blocked-grid)|🆕 Oct 30, 2026|
-|**Microsoft**|[Totals from a Tiered Rate Table](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|🆕 Oct 30, 2026|
-|**Microsoft**|[Coin Change](https://www.fastprep.io/problems/microsoft-coin-change)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-coin-change)|🆕 Oct 30, 2026|
-|**Roblox**|[Candy Crush Grid Matching and Gravity](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|[![Practice][p]](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|🆕 Oct 30, 2026|
+|**Applied Intuition**|[Locate Vehicles with Square Queries](https://www.fastprep.io/problems/applied-intuition-locate-vehicles-with-square-queries)|[![Practice][p]](https://www.fastprep.io/problems/applied-intuition-locate-vehicles-with-square-queries)|Oct 30, 2026|
+|**Compass International Holdings**|[Decode String](https://www.fastprep.io/problems/compass-decode-string)|[![Practice][p]](https://www.fastprep.io/problems/compass-decode-string)|Oct 30, 2026|
+|**Microsoft**|[Number Words to Digits in Any Language](https://www.fastprep.io/problems/microsoft-number-words-to-digits)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-number-words-to-digits)|Oct 30, 2026|
+|**Nutanix**|[Design Hit Counter](https://www.fastprep.io/problems/nutanix-design-hit-counter)|[![Practice][p]](https://www.fastprep.io/problems/nutanix-design-hit-counter)|Oct 30, 2026|
+|**OpenAI**|[Elevator Scheduling Simulation](https://www.fastprep.io/problems/openai-elevator-scheduling)|[![Practice][p]](https://www.fastprep.io/problems/openai-elevator-scheduling)|Oct 30, 2026|
+|**Snap Inc.**|[Peak of an Increasing-Then-Decreasing Array](https://www.fastprep.io/problems/snap-inc-peak-of-increasing-decreasing-array)|[![Practice][p]](https://www.fastprep.io/problems/snap-inc-peak-of-increasing-decreasing-array)|Oct 30, 2026|
+|**Spotify**|[Closest Vehicle and Charger in a Line](https://www.fastprep.io/problems/spotify-closest-vehicle-and-charger-in-a-line)|[![Practice][p]](https://www.fastprep.io/problems/spotify-closest-vehicle-and-charger-in-a-line)|Oct 30, 2026|
+|**Spotify**|[Global Charger Assignment](https://www.fastprep.io/problems/spotify-global-charger-assignment)|[![Practice][p]](https://www.fastprep.io/problems/spotify-global-charger-assignment)|Oct 30, 2026|
+|**Spotify**|[Nearest Charging Station on a Grid](https://www.fastprep.io/problems/spotify-nearest-charging-station-on-a-grid)|[![Practice][p]](https://www.fastprep.io/problems/spotify-nearest-charging-station-on-a-grid)|Oct 30, 2026|
+|**Spotify**|[Shortest Path in a Blocked Grid](https://www.fastprep.io/problems/spotify-shortest-path-in-a-blocked-grid)|[![Practice][p]](https://www.fastprep.io/problems/spotify-shortest-path-in-a-blocked-grid)|Oct 30, 2026|
+|**Microsoft**|[Totals from a Tiered Rate Table](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-tiered-rate-totals)|Oct 30, 2026|
+|**Microsoft**|[Coin Change](https://www.fastprep.io/problems/microsoft-coin-change)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-coin-change)|Oct 30, 2026|
+|**Roblox**|[Candy Crush Grid Matching and Gravity](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|[![Practice][p]](https://www.fastprep.io/problems/roblox-candy-crush-grid-matching-and-gravity)|Oct 30, 2026|
 |**Microsoft**|[Fewest Buses with the Full Route](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|Oct 29, 2026|
 |**Microsoft**|[Pizza Price Calculator](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|Oct 29, 2026|
 |**Oracle**|[Maximum Bouquet Value](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|[![Practice][p]](https://www.fastprep.io/problems/oracle-maximum-bouquet-value)|Oct 29, 2026|
