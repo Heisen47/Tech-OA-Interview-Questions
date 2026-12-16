@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**LinkedIn**|[LRU Cache with Hit and Miss Counters](https://www.fastprep.io/problems/linkedin-lru-cache-hit-miss-counters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-lru-cache-hit-miss-counters)|Sep 17, 2026|
+|**LinkedIn**|[Max Points on a Line](https://www.fastprep.io/problems/linkedin-max-points-on-a-line)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-max-points-on-a-line)|Sep 17, 2026|
 |**LinkedIn**|[Maximum Depth of Binary Tree](https://www.fastprep.io/problems/linkedin-maximum-depth-of-binary-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-maximum-depth-of-binary-tree)|Sep 17, 2026|
 |**Applied Intuition**|[Compilation Order with Topological Sort](https://www.fastprep.io/problems/applied-intuition-compilation-order-topological-sort)|Coding|[![Practice][p]](https://www.fastprep.io/problems/applied-intuition-compilation-order-topological-sort)|Sep 17, 2026|
 |**LinkedIn**|[Minimum Window Substring](https://www.fastprep.io/problems/linkedin-minimum-window-substring)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-minimum-window-substring)|Sep 17, 2026|
@@ -1743,6 +1745,4 @@
 |**Capital One**|[Design the Migration of an Acquired Online Bank](https://www.fastprep.io/system-design/acquired-online-bank-migration)|System design|[![Practice][p]](https://www.fastprep.io/system-design/acquired-online-bank-migration)|Oct 02, 2025|
 |**Marshall Wace**|[Maximum Trailing Zeros on a Path with at Most One Turn](https://www.fastprep.io/problems/marshall-wace-one-turn-trailing-zeros)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-one-turn-trailing-zeros)|Oct 01, 2025|
 |**Marshall Wace**|[Count Letters with Ordered Lowercase and Uppercase Occurrences](https://www.fastprep.io/problems/marshall-wace-ordered-letter-cases)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-ordered-letter-cases)|Oct 01, 2025|
-|**Marshall Wace**|[Shortest Subarray Covering an Integer Range](https://www.fastprep.io/problems/marshall-wace-shortest-range-cover)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-shortest-range-cover)|Oct 01, 2025|
-|**Microsoft**|[Design an AR Lens Creator and Publishing Platform](https://www.fastprep.io/system-design/ar-lens-creator-publishing-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ar-lens-creator-publishing-platform)|Sep 30, 2025|
 <a id="bottom"></a>
