@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**810 questions**
+**811 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -20,7 +20,7 @@
 |**Mercury / Mastercard / Ripple**|[Real-Time Payment Fraud Detection](https://www.fastprep.io/system-design/real-time-payment-fraud-detection)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-payment-fraud-detection)|🔥 Dec 14, 2026|
 |**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 14, 2026|
 |**DoorDash / ION Group**|[Food Review System](https://www.fastprep.io/system-design/food-review-system)|[![Practice][p]](https://www.fastprep.io/system-design/food-review-system)|🔥 Dec 14, 2026|
-|**OnePay / Razorpay / Infosys / BNSF Railway / Agoda / Paytm**|[Durable Messaging Chat System](https://www.fastprep.io/system-design/durable-messaging-chat-system)|[![Practice][p]](https://www.fastprep.io/system-design/durable-messaging-chat-system)|🔥 Dec 14, 2026|
+|**OnePay / Razorpay / Infosys / BNSF Railway / Agoda / Paytm / American Express**|[Durable Messaging Chat System](https://www.fastprep.io/system-design/durable-messaging-chat-system)|[![Practice][p]](https://www.fastprep.io/system-design/durable-messaging-chat-system)|🔥 Dec 14, 2026|
 |**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 13, 2026|
 |**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🔥 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
@@ -704,6 +704,7 @@
 |**Mastercard**|[Design an Account Health Scoring Platform](https://www.fastprep.io/system-design/account-health-scoring-platform)|[![Practice][p]](https://www.fastprep.io/system-design/account-health-scoring-platform)|Mar 28, 2025|
 |**Atlassian**|[Crossword Hint Delivery](https://www.fastprep.io/system-design/crossword-hint-delivery)|[![Practice][p]](https://www.fastprep.io/system-design/crossword-hint-delivery)|Mar 12, 2025|
 |**Chainalysis**|[Design a Real-Time Multi-Chain Blockchain Data Pipeline](https://www.fastprep.io/system-design/multi-chain-blockchain-data-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/multi-chain-blockchain-data-pipeline)|Mar 06, 2025|
+|**American Express**|[Design a Flight Booking REST API](https://www.fastprep.io/system-design/flight-booking-rest-api)|[![Practice][p]](https://www.fastprep.io/system-design/flight-booking-rest-api)|Mar 04, 2025|
 |**SpaceX**|[Design a Hardware Component Test Orchestration Platform](https://www.fastprep.io/system-design/hardware-component-test-orchestration)|[![Practice][p]](https://www.fastprep.io/system-design/hardware-component-test-orchestration)|Feb 27, 2025|
 |**Zipline**|[Design a Drone Route Planning Geospatial Platform](https://www.fastprep.io/system-design/drone-route-planning-geospatial-platform)|[![Practice][p]](https://www.fastprep.io/system-design/drone-route-planning-geospatial-platform)|Feb 22, 2025|
 |**Rippling**|[Design a Customer Document Review Queue](https://www.fastprep.io/system-design/customer-document-review-queue)|[![Practice][p]](https://www.fastprep.io/system-design/customer-document-review-queue)|Jan 23, 2025|

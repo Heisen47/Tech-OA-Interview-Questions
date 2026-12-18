@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**267 questions**
+**268 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -81,7 +81,7 @@
 |**Databricks**|[Design a WAL-Backed Batch Log Writer](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|[![Practice][p]](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|Oct 15, 2026|
 |**Globalization Partners / Coupa Software / Adobe / Tripjack**|[Design and Repair a Thread-Safe Configuration Singleton](https://www.fastprep.io/low-level-design/thread-safe-configuration-singleton)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-configuration-singleton)|Oct 13, 2026|
 |**Adobe**|[Design and Implement Shared and Weak Ownership Pointers](https://www.fastprep.io/low-level-design/smart-pointer-ownership-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-pointer-ownership-domain)|Oct 13, 2026|
-|**Amazon / Goldman Sachs / Wayfair / Walmart / Navan / Uber / Morgan Stanley**|[Design a Multi-Floor Parking Lot](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|Oct 12, 2026|
+|**Amazon / Goldman Sachs / Wayfair / Walmart / Navan / Uber / Morgan Stanley / American Express**|[Design a Multi-Floor Parking Lot](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|Oct 12, 2026|
 |**Sentry / Amazon**|[Design and Implement a Multi-Entrance Parking Lot](https://www.fastprep.io/low-level-design/multi-entrance-sized-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-entrance-sized-parking-lot)|Oct 12, 2026|
 |**Amazon**|[Design a Bounded Flash Logging Buffer](https://www.fastprep.io/low-level-design/flash-partition-logging-buffer)|[![Practice][p]](https://www.fastprep.io/low-level-design/flash-partition-logging-buffer)|Oct 11, 2026|
 |**Okta**|[Design a Persistent Chronological Social Feed](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|Oct 11, 2026|
@@ -247,6 +247,7 @@
 |**Morgan Stanley**|[Design an Earbud Connection and Playback Model](https://www.fastprep.io/low-level-design/earbud-connection-playback-model)|[![Practice][p]](https://www.fastprep.io/low-level-design/earbud-connection-playback-model)|Feb 10, 2023|
 |**Sentry**|[Design an Inventory Tracking System](https://www.fastprep.io/low-level-design/store-inventory-tracking-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/store-inventory-tracking-system)|Jan 13, 2023|
 |**Scale AI**|[Design and Implement a Task and Worker Assignment Model](https://www.fastprep.io/low-level-design/task-worker-assignment-model)|[![Practice][p]](https://www.fastprep.io/low-level-design/task-worker-assignment-model)|Sep 09, 2022|
+|**American Express**|[Design a School Records Data Model](https://www.fastprep.io/low-level-design/school-records-data-model)|[![Practice][p]](https://www.fastprep.io/low-level-design/school-records-data-model)|Mar 28, 2022|
 |**Grubhub**|[Air Traffic Control System](https://www.fastprep.io/low-level-design/air-traffic-control-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/air-traffic-control-system)|Mar 26, 2022|
 |**Patreon**|[Design and Implement a Pluggable Cache Layer for a Slow API](https://www.fastprep.io/low-level-design/slow-api-pluggable-cache-layer)|[![Practice][p]](https://www.fastprep.io/low-level-design/slow-api-pluggable-cache-layer)|Mar 03, 2022|
 |**Bloomberg LP**|[Design a Ticketed Parking Lot with Defragmentation](https://www.fastprep.io/low-level-design/ticketed-parking-lot-defragmentation)|[![Practice][p]](https://www.fastprep.io/low-level-design/ticketed-parking-lot-defragmentation)|Feb 28, 2022|
