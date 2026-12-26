@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Uber**|[Shortest Increasing Path to a Target](https://www.fastprep.io/problems/uber-shortest-increasing-target-path)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-shortest-increasing-target-path)|Sep 18, 2026|
+|**Uber**|[Zigzag Board Adjacent Swaps](https://www.fastprep.io/problems/uber-zigzag-board-adjacent-swaps)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-zigzag-board-adjacent-swaps)|Sep 18, 2026|
+|**IBM**|[Customer Resource Usage Analysis](https://www.fastprep.io/problems/ibm-customer-resource-usage-analysis)|SQL|[![Practice][p]](https://www.fastprep.io/problems/ibm-customer-resource-usage-analysis)|Sep 18, 2026|
+|**IBM**|[Tool Changer](https://www.fastprep.io/problems/ibm-tool-changer)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ibm-tool-changer)|Sep 18, 2026|
 |**Amazon**|[Course Order and Cycle](https://www.fastprep.io/problems/amazon-course-order-and-cycle)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-course-order-and-cycle)|Sep 17, 2026|
 |**Unattributed**|[Filter and Batch Concurrent Logs](https://www.fastprep.io/project-coding/concurrent-log-filter-batcher)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/concurrent-log-filter-batcher)|Sep 17, 2026|
 |**Citadel**|[Top Ten Trades by Notional Value](https://www.fastprep.io/problems/citadel-top-ten-trades-by-notional)|Coding|[![Practice][p]](https://www.fastprep.io/problems/citadel-top-ten-trades-by-notional)|Sep 17, 2026|
@@ -1740,8 +1744,4 @@
 |**Zillow**|[Design a Hosted Email Service](https://www.fastprep.io/system-design/hosted-email-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/hosted-email-service)|Oct 13, 2025|
 |**Motive**|[Search in Rotated Sorted Array](https://www.fastprep.io/problems/motive-search-in-rotated-sorted-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/motive-search-in-rotated-sorted-array)|Oct 11, 2025|
 |**Morgan Stanley**|[Model Room Appliances with OOP](https://www.fastprep.io/low-level-design/room-appliance-oop-model)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/room-appliance-oop-model)|Oct 11, 2025|
-|**Capital One**|[Design a Bank Customer's Credit and Debit Cards](https://www.fastprep.io/low-level-design/customer-account-credit-and-debit-cards)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/customer-account-credit-and-debit-cards)|Oct 11, 2025|
-|**Datadog**|[Design a Flight Deal Notification Service](https://www.fastprep.io/system-design/flight-deal-notification-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/flight-deal-notification-service)|Oct 09, 2025|
-|**Datadog**|[Fill Missing Points on Line Segments](https://www.fastprep.io/problems/datadog-linear-interpolation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/datadog-linear-interpolation)|Oct 09, 2025|
-|**Microsoft**|[Design RAG-Assisted Kusto Query Generation](https://www.fastprep.io/system-design/rag-assisted-kusto-query-generation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/rag-assisted-kusto-query-generation)|Oct 08, 2025|
 <a id="bottom"></a>
