@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Capital One**|[Compare Counts Around Pivot](https://www.fastprep.io/problems/capital-one-compare-counts-around-pivot)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capital-one-compare-counts-around-pivot)|Sep 18, 2026|
+|**Capital One**|[Reconstruct Landmark Journey](https://www.fastprep.io/problems/capital-one-reconstruct-landmark-journey)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capital-one-reconstruct-landmark-journey)|Sep 18, 2026|
 |**Capital One**|[Linear Warehouse Drone Delivery](https://www.fastprep.io/problems/capital-one-linear-warehouse-drone-delivery)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capital-one-linear-warehouse-drone-delivery)|Sep 18, 2026|
 |**Two Sigma**|[Sewer Drainage Partition](https://www.fastprep.io/problems/twosigma-sewer-drainage-partition)|Coding|[![Practice][p]](https://www.fastprep.io/problems/twosigma-sewer-drainage-partition)|Sep 18, 2026|
 |**Uber**|[Large Structured Data Filesystem](https://www.fastprep.io/system-design/large-structured-data-filesystem)|System design|[![Practice][p]](https://www.fastprep.io/system-design/large-structured-data-filesystem)|Sep 18, 2026|
@@ -1742,6 +1744,4 @@
 |**Apple**|[LLM SDK Output Strategies](https://www.fastprep.io/problems/apple-llm-sdk-output-strategies)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-llm-sdk-output-strategies)|Oct 15, 2025|
 |**Capital One**|[Design a Mobile Weather Forecast App](https://www.fastprep.io/system-design/mobile-weather-forecast-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-weather-forecast-app)|Oct 14, 2025|
 |**Amazon**|[Furthest Building with Bricks and Ladders](https://www.fastprep.io/problems/amazon-furthest-building-you-can-reach)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-furthest-building-you-can-reach)|Oct 13, 2025|
-|**Amazon**|[Maximum Truck Weight Between Two Cities](https://www.fastprep.io/problems/amazon-maximum-truck-weight)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-maximum-truck-weight)|Oct 13, 2025|
-|**Amazon**|[All Word Decompositions in a Word List](https://www.fastprep.io/problems/amazon-all-word-decompositions)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-all-word-decompositions)|Oct 13, 2025|
 <a id="bottom"></a>
