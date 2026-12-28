@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Microsoft**|[Stable Unique Column Renames](https://www.fastprep.io/problems/microsoft-stable-column-renames)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-stable-column-renames)|Sep 18, 2026|
+|**Reddit**|[Straight-Line Word Search](https://www.fastprep.io/problems/reddit-straight-line-word-search)|Coding|[![Practice][p]](https://www.fastprep.io/problems/reddit-straight-line-word-search)|Sep 18, 2026|
+|**Render**|[Top-K IP Addresses Across Log Files](https://www.fastprep.io/problems/render-top-k-ip-addresses-from-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/render-top-k-ip-addresses-from-logs)|Sep 18, 2026|
 |**Robinhood**|[Fractional Share Inventory Flattening](https://www.fastprep.io/problems/robinhood-fractional-share-inventory-flattening)|Coding|[![Practice][p]](https://www.fastprep.io/problems/robinhood-fractional-share-inventory-flattening)|Sep 18, 2026|
 |**Robinhood**|[Unique Transitive Dependent Counts](https://www.fastprep.io/problems/robinhood-unique-transitive-dependent-counts)|Coding|[![Practice][p]](https://www.fastprep.io/problems/robinhood-unique-transitive-dependent-counts)|Sep 18, 2026|
 |**Roblox**|[Count and Score Distinct Hat Assignments](https://www.fastprep.io/problems/roblox-hat-assignment-count-and-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/roblox-hat-assignment-count-and-score)|Sep 18, 2026|
@@ -1741,7 +1744,4 @@
 |**Temporal**|[Game of Life Next Generation](https://www.fastprep.io/problems/temporal-game-of-life)|Coding|[![Practice][p]](https://www.fastprep.io/problems/temporal-game-of-life)|Oct 19, 2025|
 |**WhatNot**|[Remove Duplicate Characters](https://www.fastprep.io/problems/whatnot-remove-duplicate-characters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/whatnot-remove-duplicate-characters)|Oct 19, 2025|
 |**Google**|[Design Cost-Aware Content Integrity Decisions](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|Oct 18, 2025|
-|**Rippling**|[Design Driver Dispatch for Food Orders](https://www.fastprep.io/low-level-design/food-order-driver-dispatch-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/food-order-driver-dispatch-domain)|Oct 18, 2025|
-|**Scale AI**|[Party Windows and Dead Zone Time](https://www.fastprep.io/problems/scale-ai-party-windows-dead-zone-time)|Coding|[![Practice][p]](https://www.fastprep.io/problems/scale-ai-party-windows-dead-zone-time)|Oct 17, 2025|
-|**Google**|[Minimize the Maximum Pages Allocated](https://www.fastprep.io/problems/google-minimize-maximum-pages-allocation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-minimize-maximum-pages-allocation)|Oct 16, 2025|
 <a id="bottom"></a>
