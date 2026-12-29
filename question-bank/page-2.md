@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Instacart**|[Worker Management with Promotions and Double-Paid Time](https://www.fastprep.io/problems/instacart-worker-management-double-paid-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/instacart-worker-management-double-paid-intervals)|Sep 18, 2026|
+|**Microsoft**|[Convert Hexadecimal to Dotted IPv4](https://www.fastprep.io/problems/microsoft-hexadecimal-to-ipv4)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-hexadecimal-to-ipv4)|Sep 18, 2026|
+|**Microsoft**|[Parse a Signed Integer in Any Base](https://www.fastprep.io/problems/microsoft-parse-integer-arbitrary-base)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-parse-integer-arbitrary-base)|Sep 18, 2026|
+|**Microsoft**|[Reconstruct Digits from Jumbled English Words](https://www.fastprep.io/problems/microsoft-reconstruct-english-digits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-reconstruct-english-digits)|Sep 18, 2026|
 |**Microsoft**|[Stable Unique Column Renames](https://www.fastprep.io/problems/microsoft-stable-column-renames)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-stable-column-renames)|Sep 18, 2026|
 |**Reddit**|[Straight-Line Word Search](https://www.fastprep.io/problems/reddit-straight-line-word-search)|Coding|[![Practice][p]](https://www.fastprep.io/problems/reddit-straight-line-word-search)|Sep 18, 2026|
 |**Render**|[Top-K IP Addresses Across Log Files](https://www.fastprep.io/problems/render-top-k-ip-addresses-from-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/render-top-k-ip-addresses-from-logs)|Sep 18, 2026|
@@ -1740,8 +1744,4 @@
 |**Microsoft**|[Design a Role-Based Password Validator](https://www.fastprep.io/low-level-design/role-based-password-validator)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/role-based-password-validator)|Oct 25, 2025|
 |**Zillow**|[Design Saved Home Searches](https://www.fastprep.io/system-design/saved-home-searches)|System design|[![Practice][p]](https://www.fastprep.io/system-design/saved-home-searches)|Oct 23, 2025|
 |**Rippling**|[Maximum Parenthesis Nesting Depth](https://www.fastprep.io/problems/rippling-maximum-parenthesis-depth)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-maximum-parenthesis-depth)|Oct 22, 2025|
-|**Temporal**|[Concurrent Web Crawler Reachability](https://www.fastprep.io/problems/temporal-concurrent-web-crawler)|Coding|[![Practice][p]](https://www.fastprep.io/problems/temporal-concurrent-web-crawler)|Oct 19, 2025|
-|**Temporal**|[Game of Life Next Generation](https://www.fastprep.io/problems/temporal-game-of-life)|Coding|[![Practice][p]](https://www.fastprep.io/problems/temporal-game-of-life)|Oct 19, 2025|
-|**WhatNot**|[Remove Duplicate Characters](https://www.fastprep.io/problems/whatnot-remove-duplicate-characters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/whatnot-remove-duplicate-characters)|Oct 19, 2025|
-|**Google**|[Design Cost-Aware Content Integrity Decisions](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|Oct 18, 2025|
 <a id="bottom"></a>
