@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[Sliding Window Average Excluding the Largest K Values](https://www.fastprep.io/problems/google-sliding-window-average-excluding-largest-k)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-sliding-window-average-excluding-largest-k)|Sep 18, 2026|
+|**Instacart**|[Timed Task Management](https://www.fastprep.io/problems/instacart-timed-task-management)|Coding|[![Practice][p]](https://www.fastprep.io/problems/instacart-timed-task-management)|Sep 18, 2026|
 |**Instacart**|[Worker Management with Promotions and Double-Paid Time](https://www.fastprep.io/problems/instacart-worker-management-double-paid-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/instacart-worker-management-double-paid-intervals)|Sep 18, 2026|
 |**Microsoft**|[Convert Hexadecimal to Dotted IPv4](https://www.fastprep.io/problems/microsoft-hexadecimal-to-ipv4)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-hexadecimal-to-ipv4)|Sep 18, 2026|
 |**Microsoft**|[Parse a Signed Integer in Any Base](https://www.fastprep.io/problems/microsoft-parse-integer-arbitrary-base)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-parse-integer-arbitrary-base)|Sep 18, 2026|
@@ -1741,7 +1743,4 @@
 |**Tennr / Wayfair / Atlassian**|[Design a Horizontally Scaled PostgreSQL Database](https://www.fastprep.io/system-design/horizontally-scaled-postgresql-database)|System design|[![Practice][p]](https://www.fastprep.io/system-design/horizontally-scaled-postgresql-database)|Oct 26, 2025|
 |**Rippling**|[Merge Two Sorted Arrays](https://www.fastprep.io/problems/rippling-merge-two-sorted-arrays)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-merge-two-sorted-arrays)|Oct 25, 2025|
 |**NVIDIA**|[Count Splits with Larger Left Sum](https://www.fastprep.io/problems/nvidia-count-left-greater-splits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/nvidia-count-left-greater-splits)|Oct 25, 2025|
-|**Microsoft**|[Design a Role-Based Password Validator](https://www.fastprep.io/low-level-design/role-based-password-validator)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/role-based-password-validator)|Oct 25, 2025|
-|**Zillow**|[Design Saved Home Searches](https://www.fastprep.io/system-design/saved-home-searches)|System design|[![Practice][p]](https://www.fastprep.io/system-design/saved-home-searches)|Oct 23, 2025|
-|**Rippling**|[Maximum Parenthesis Nesting Depth](https://www.fastprep.io/problems/rippling-maximum-parenthesis-depth)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-maximum-parenthesis-depth)|Oct 22, 2025|
 <a id="bottom"></a>
