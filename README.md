@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,145)](formats/coding.md) · [SQL (80)](formats/sql.md) · [System design (842)](formats/system-design.md) · [Low-level design (277)](formats/low-level-design.md) · [AI coding (167)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,145)](formats/coding.md) · [SQL (80)](formats/sql.md) · [System design (843)](formats/system-design.md) · [Low-level design (277)](formats/low-level-design.md) · [AI coding (168)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -35,6 +35,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 | :-- | :-- | :-- | :-: | :-- |
 |**Decagon**|[Design a Post-Training Platform for SFT and RL on Shared GPUs](https://www.fastprep.io/system-design/shared-gpu-post-training-platform-sft-rl)|System design|[![Practice][p]](https://www.fastprep.io/system-design/shared-gpu-post-training-platform-sft-rl)|🔥 Dec 31, 2026|
 |**Fireworks AI**|[Design LLM Post-Training from Human Trajectory Scores](https://www.fastprep.io/system-design/llm-post-training-from-human-trajectory-scores)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-post-training-from-human-trajectory-scores)|🔥 Dec 31, 2026|
+|**Decagon**|[Design Skill Retrieval for an AI Agent's Prompt](https://www.fastprep.io/system-design/agent-skill-retrieval-for-prompt-context)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-skill-retrieval-for-prompt-context)|🔥 Dec 31, 2026|
 |**LeadSquared**|[Design a Customer Chat System over WhatsApp and SMS](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|🔥 Dec 30, 2026|
 |**Vals AI**|[Design a Benchmark Runner Under a Model Token Limit](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|🔥 Dec 29, 2026|
 |**Stripe / PhonePe / Broccoli AI / The Walt Disney Company / Pronto**|[Design a Feature Flag Platform](https://www.fastprep.io/system-design/feature-flag-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/feature-flag-platform)|🔥 Dec 29, 2026|
@@ -45,6 +46,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**OpenAI / ByteDance**|[Payment Hold, Charge, and Settlement](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|System design|[![Practice][p]](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|🔥 Dec 29, 2026|
 |**Mercor**|[Design Context Window Management for an AI Assistant](https://www.fastprep.io/system-design/llm-context-window-management)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-context-window-management)|🔥 Dec 29, 2026|
 |**Mercor**|[Design Prompt Injection Defenses for an AI Agent](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|🔥 Dec 29, 2026|
+|**NVIDIA**|[Build a Native Metrics Collector](https://www.fastprep.io/project-coding/nvidia-native-metrics-collector)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/nvidia-native-metrics-collector)|🔥 Dec 29, 2026|
 |**Vals AI**|[Design a Benchmark Runner for a Rate-Limited Model](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Harness for AI Agents and Benchmarks](https://www.fastprep.io/system-design/agent-benchmark-harness)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-benchmark-harness)|🔥 Dec 28, 2026|
 |**Google**|[Design the Production Version of a Financial AI Agent](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|System design|[![Practice][p]](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|🔥 Dec 28, 2026|
@@ -1676,7 +1678,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Microsoft**|[Keyed Bounded Executor Schedule](https://www.fastprep.io/problems/microsoft-keyed-bounded-executor)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-keyed-bounded-executor)|Sep 19, 2026|
 |**Microsoft**|[3Sum](https://www.fastprep.io/problems/microsoft-three-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-three-sum)|Sep 19, 2026|
 |**Oracle**|[Island Count and Maximum Area](https://www.fastprep.io/problems/oracle-island-count-and-max-area)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-island-count-and-max-area)|Sep 19, 2026|
-|**Oracle**|[Retry with an Attempt Limit](https://www.fastprep.io/problems/oracle-retry-with-attempt-limit)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-retry-with-attempt-limit)|Sep 19, 2026|
-|**Google**|[Nth Staged License Plate](https://www.fastprep.io/problems/google-nth-staged-license-plate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-nth-staged-license-plate)|Sep 19, 2026|
-|**Google**|[Merge Subsequences Into a Consistent Total Order](https://www.fastprep.io/problems/google-merge-subsequences-into-total-order)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-merge-subsequences-into-total-order)|Sep 19, 2026|
 <a id="bottom"></a>
